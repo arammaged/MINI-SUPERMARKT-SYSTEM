@@ -236,7 +236,7 @@ int main()
                     discount = totalBill * 0.10;
                     cout << "Discount Rate: 10%" << endl;
                 }
-                else if (totalBill >= 200)
+                else if (totalBill >= 200 && totalBill < 500)
                 {
                     discount = totalBill * 0.05;
                     cout << "Discount Rate: 5%" << endl;
